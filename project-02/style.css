@@ -178,7 +178,7 @@ main {
     border-radius: 5px;
 }
 
-/*Specific Changes*/
+/*Content Styles*/
 
 .home-content {
     max-width: 800px;
@@ -187,9 +187,11 @@ main {
     font-family: monospace;
 }
 
-.home-content img {
+.profile-image-container {
     justify-self: center;
     align-items: center;
+    border: 3px solid #afafaf;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5);
     display: flex;
     min-width: 250px;
     min-height: 250px;
